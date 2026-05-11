@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu | HomeFeast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+    <div class="brand">
+        <span class="brand-heart">♡</span>
+        <h2>HomeFeast</h2>
+        <p>Homemade with love</p>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="active">Meals</a>
+        <a href="plans.html">Plans</a>
+        <a href="about.html">About Us</a>
+        <a href="order.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="cart-btn" onclick="window.location.href='order.html'">
+            🛒
+            <span id="cartCount">0</span>
+        </button>
+
+        <button class="nav-btn" onclick="window.location.href='order.html'">
+            Order Now
+            <span>⌂</span>
+        </button>
+    </div>
+</header>
+
+    <main class="menu-page">
+
+        <section class="menu-hero">
+            <p class="menu-badge">Fresh Homemade Menu</p>
+
+            <h1>Explore Our Daily Meals</h1>
+
+            <p>
+                Choose from fresh veg meals, protein-rich non-veg dishes, chef’s specials,
+                desserts, and refreshing drinks.
+            </p>
+        </section>
+
+        <section class="menu-filter-box">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="veg">Veg Meals</button>
+            <button class="filter-btn" data-category="nonveg">Non-Veg Meals</button>
+            <button class="filter-btn" data-category="special">Chef’s Specials</button>
+            <button class="filter-btn" data-category="dessert">Desserts</button>
+            <button class="filter-btn" data-category="drink">Drinks</button>
+        </section>
+
+        <section class="full-menu-grid">
+
+            <!-- VEG MEALS -->
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="veg-thali.jpg" alt="Veg Thali">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Veg Thali</h3>
+                        <p>★ 4.8</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Dal, rice, 2 rotis, mix sabji, papad and salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹139</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="paneer-meal.jpg" alt="Paneer Curry Meal">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Paneer Curry Meal</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Paneer curry, 4 rotis, fresh salad and pickle.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹169</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="chole-bhature.jpg" alt="Chole Bhature">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Chole Bhature</h3>
+                        <p>★ 4.6</p>
+                    </div>
+
+                    <p class="food-desc">
+                        2 bhature, spicy chole, pickle and onion salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹149</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg special">
+                <div class="food-image">
+                    <img src="rajma-chawal.jpg" alt="Rajma Chawal Combo">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Rajma Chawal Combo</h3>
+                        <p>★ 4.8</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Rajma curry, steamed rice, salad and pickle.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹149</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="aloo-paratha.jpg" alt="Aloo Paratha Combo">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Aloo Paratha Combo</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Stuffed aloo paratha served with curd, pickle and salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹129</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="south-indian-meal.jpg" alt="South Indian Mini Meal">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>South Indian Mini Meal</h3>
+                        <p>★ 4.8</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Idli, dosa, sambhar, chutney and a light homestyle touch.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹159</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="dal-khichdi.jpg" alt="Dal Khichdi Bowl">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Dal Khichdi Bowl</h3>
+                        <p>★ 4.6</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Comforting dal khichdi served with papad, curd and pickle.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹119</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="mushroom-masala.jpg" alt="Mushroom Masala Meal">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Mushroom Masala Meal</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Mushroom masala with rotis, rice, salad and pickle.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹169</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="dal-tadka.jpg" alt="Dal Tadka Rice">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Dal Tadka Rice</h3>
+                        <p>★ 4.6</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Yellow dal tadka served with steamed rice and salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹129</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="veg">
+                <div class="food-image">
+                    <img src="veg-pulao.jpg" alt="Veg Pulao">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Veg Pulao</h3>
+                        <p>★ 4.5</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Fragrant veg pulao served with raita and pickle.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹139</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NON-VEG MEALS -->
+            <div class="food-card" data-category="nonveg">
+                <div class="food-image">
+                    <img src="protein-meal.jpg" alt="Protein Meal">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Chicken Protein Meal</h3>
+                        <p>★ 4.9</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Grilled chicken, rice, boiled egg and salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹199</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg special">
+                <div class="food-image">
+                    <img src="chicken-biryani.jpg" alt="Chicken Biryani">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Chicken Biryani</h3>
+                        <p>★ 4.9</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Fragrant rice, tender chicken, raita and salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹189</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg">
+                <div class="food-image">
+                    <img src="chicken-curry-rice.jpg" alt="Chicken Curry Rice">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Chicken Curry Rice</h3>
+                        <p>★ 4.8</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Homestyle chicken curry served with steamed rice and salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹189</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg">
+                <div class="food-image">
+                    <img src="egg-curry-rice.jpg" alt="Egg Curry Rice">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Egg Curry Rice</h3>
+                        <p>★ 4.6</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Spiced egg curry served with rice, onion salad and pickle.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹149</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg">
+                <div class="food-image">
+                    <img src="fish-curry-rice.jpg" alt="Fish Curry Rice">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Fish Curry Rice</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Comforting fish curry served with rice and fresh salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹209</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg special">
+                <div class="food-image">
+                    <img src="butter-chicken.jpg" alt="Butter Chicken Meal">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Butter Chicken Meal</h3>
+                        <p>★ 4.9</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Creamy butter chicken served with naan or rice.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹229</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg">
+                <div class="food-image">
+                    <img src="chicken-keema.jpg" alt="Chicken Keema Rice Bowl">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Chicken Keema Rice Bowl</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Chicken keema served over rice with salad and chutney.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹199</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg">
+                <div class="food-image">
+                    <img src="grilled-chicken.jpg" alt="Grilled Chicken Rice Bowl">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Grilled Chicken Rice Bowl</h3>
+                        <p>★ 4.8</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Grilled chicken, rice, veggies and a light protein meal feel.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹219</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg">
+                <div class="food-image">
+                    <img src="chicken-roll.jpg" alt="Chicken Roll">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Chicken Roll</h3>
+                        <p>★ 4.6</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Soft roll filled with juicy chicken, onion and chutney.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹119</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="nonveg">
+                <div class="food-image">
+                    <img src="egg-roll.jpg" alt="Egg Roll">
+                    <span class="food-type nonveg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Egg Roll</h3>
+                        <p>★ 4.5</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Classic egg roll with onions, sauces and homestyle flavour.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹99</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CHEF'S SPECIALS -->
+            <div class="food-card" data-category="special veg">
+                <div class="food-image">
+                    <img src="homemade-thali.jpg" alt="HomeFeast Special Thali">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>HomeFeast Special Thali</h3>
+                        <p>★ 4.9</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Rice, rotis, dal, two sabjis, papad, curd and salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹199</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="special veg">
+                <div class="food-image">
+                    <img src="paneer-meal.jpg" alt="Paneer Deluxe Combo">
+                    <span class="food-type veg-type"><span></span></span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Paneer Deluxe Combo</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Paneer curry, jeera rice, 3 rotis and salad.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹189</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DESSERTS -->
+            <div class="food-card" data-category="dessert">
+                <div class="food-image">
+                    <img src="gulabjamun.jpg" alt="Gulab Jamun">
+                    <span class="dessert-label">Sweet</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Gulab Jamun</h3>
+                        <p>★ 4.8</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Soft homemade gulab jamun, 2 pieces.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹79</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="dessert">
+                <div class="food-image">
+                    <img src="kheer.jpg" alt="Kheer">
+                    <span class="dessert-label">Sweet</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Kheer</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Creamy rice dessert prepared with milk and dry fruits.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹69</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="dessert">
+                <div class="food-image">
+                    <img src="rasgulla.jpg" alt="Rasgulla">
+                    <span class="dessert-label">Sweet</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Rasgulla</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Soft and juicy rasgulla served chilled, 2 pieces.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹69</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="dessert">
+                <div class="food-image">
+                    <img src="suji-halwa.jpg" alt="Suji Halwa">
+                    <span class="dessert-label">Sweet</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Suji Halwa</h3>
+                        <p>★ 4.6</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Warm homemade suji halwa with ghee and dry fruits.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹59</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="dessert">
+                <div class="food-image">
+                    <img src="gajar-halwa.jpg" alt="Gajar Halwa">
+                    <span class="dessert-label">Sweet</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Gajar Halwa</h3>
+                        <p>★ 4.8</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Rich carrot halwa prepared with milk, ghee and nuts.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹89</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="dessert">
+                <div class="food-image">
+                    <img src="brownie.jpg" alt="Brownie">
+                    <span class="dessert-label">Sweet</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Brownie</h3>
+                        <p>★ 4.6</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Soft chocolate brownie for a simple sweet treat.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹99</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DRINKS -->
+            <div class="food-card" data-category="drink">
+                <div class="food-image">
+                    <img src="masalachaas.jpg" alt="Masala Chaas">
+                    <span class="drink-label">Drink</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Masala Chaas</h3>
+                        <p>★ 4.6</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Refreshing spiced buttermilk for a light meal.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹49</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="drink">
+                <div class="food-image">
+                    <img src="aampanna.jpg" alt="Aam Panna">
+                    <span class="drink-label">Drink</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Aam Panna</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Tangy mango cooler with refreshing summer flavour.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹59</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="drink">
+                <div class="food-image">
+                    <img src="sweet-lassi.jpg" alt="Sweet Lassi">
+                    <span class="drink-label">Drink</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Sweet Lassi</h3>
+                        <p>★ 4.8</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Creamy sweet lassi made with curd and light sweetness.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹69</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="drink">
+                <div class="food-image">
+                    <img src="lemon-mint-cooler.jpg" alt="Lemon Mint Cooler">
+                    <span class="drink-label">Drink</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Lemon Mint Cooler</h3>
+                        <p>★ 4.7</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Fresh lemon cooler with mint for a refreshing sip.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹59</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="drink">
+                <div class="food-image">
+                    <img src="jaljeera.jpg" alt="Jaljeera">
+                    <span class="drink-label">Drink</span>
+                </div>
+
+                <div class="food-content">
+                    <div class="food-head">
+                        <h3>Jaljeera</h3>
+                        <p>★ 4.5</p>
+                    </div>
+
+                    <p class="food-desc">
+                        Tangy and spicy jaljeera for a light refreshing taste.
+                    </p>
+
+                    <div class="food-bottom">
+                        <strong>₹49</strong>
+                        <button>Add</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="simple-footer">
+        <p>© 2026 HomeFeast. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

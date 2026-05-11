@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Order | HomeFeast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-heart">♡</span>
+            <h2>HomeFeast</h2>
+            <p>Homemade with love</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Meals</a>
+            <a href="plans.html">Plans</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html">Contact</a>
+        </nav>
+
+        <button class="nav-btn" onclick="window.location.href='order.html'">
+            Order Now
+            <span>⌂</span>
+        </button>
+    </header>
+
+    <main class="track-page">
+
+        <section class="track-hero">
+            <p class="track-badge">Live Order Tracking</p>
+
+            <h1>Track Your HomeFeast Order</h1>
+
+            <p>
+                Your order is being prepared and will reach you soon. Follow the delivery
+                progress and estimated arrival time below.
+            </p>
+        </section>
+
+        <section class="tracking-layout">
+
+            <!-- LEFT TRACKING INFO -->
+            <div class="tracking-info-card">
+                <div class="tracking-top">
+                    <div>
+                        <p class="small-label">Tracking ID</p>
+                        <h2 id="trackingId">HF2026-4821</h2>
+                    </div>
+
+                    <span class="tracking-status">Out for Delivery</span>
+                </div>
+
+                <div class="eta-box">
+                    <div>
+                        <p>Estimated Time</p>
+                        <h3 id="etaTime">25 mins</h3>
+                    </div>
+
+                    <div class="eta-icon">🚚</div>
+                </div>
+
+                <div class="progress-line">
+
+                    <div class="progress-step completed">
+                        <span>✓</span>
+                        <div>
+                            <h4>Order Confirmed</h4>
+                            <p>Your order request has been received.</p>
+                        </div>
+                    </div>
+
+                    <div class="progress-step completed">
+                        <span>✓</span>
+                        <div>
+                            <h4>Meal Preparing</h4>
+                            <p>Your food is being freshly cooked.</p>
+                        </div>
+                    </div>
+
+                    <div class="progress-step active">
+                        <span>3</span>
+                        <div>
+                            <h4>Out for Delivery</h4>
+                            <p>Delivery partner is on the way.</p>
+                        </div>
+                    </div>
+
+                    <div class="progress-step">
+                        <span>4</span>
+                        <div>
+                            <h4>Delivered</h4>
+                            <p>Your meal will be delivered soon.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- RIGHT MAP CARD -->
+            <div class="map-card">
+                <div class="map-header">
+                    <div>
+                        <p class="small-label">Delivery Route</p>
+                        <h2>Home Kitchen to Your Location</h2>
+                    </div>
+
+                    <span>Map Preview</span>
+                </div>
+
+                <div class="fake-map">
+                    <div class="route-line"></div>
+
+                    <div class="map-point kitchen-point">
+                        <span>🏠</span>
+                        <p>Kitchen</p>
+                    </div>
+
+                    <div class="delivery-bike">
+                        🛵
+                    </div>
+
+                    <div class="map-point user-point">
+                        <span>📍</span>
+                        <p>You</p>
+                    </div>
+                </div>
+
+                <div class="partner-card">
+                    <div class="partner-avatar">R</div>
+
+                    <div>
+                        <h3>Rohan Kumar</h3>
+                        <p>Delivery Partner</p>
+                    </div>
+
+                    <button onclick="alert('Calling feature will work after backend integration.')">
+                        Call
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="tracking-note">
+            <h2>SMS Confirmation Sent</h2>
+            <p>
+                A confirmation message with your tracking ID has been sent to your registered
+                phone number. Real SMS and live GPS tracking can be added later using backend,
+                SMS API, and map integration.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="simple-footer">
+        <p>© 2026 HomeFeast. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

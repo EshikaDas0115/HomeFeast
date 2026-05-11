@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeFeast | Homemade Tiffin Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+    <div class="brand">
+        <span class="brand-heart">♡</span>
+        <h2>HomeFeast</h2>
+        <p>Homemade with love</p>
+    </div>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="menu.html">Meals</a>
+        <a href="plans.html">Plans</a>
+        <a href="about.html">About Us</a>
+        <a href="order.html">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+        <button class="cart-btn" onclick="window.location.href='order.html'">
+            🛒
+            <span id="cartCount">0</span>
+        </button>
+
+        <button class="nav-btn" onclick="window.location.href='order.html'">
+            Order Now
+            <span>⌂</span>
+        </button>
+    </div>
+</header>
+
+    <!-- HERO SECTION -->
+    <main class="hero" id="home">
+
+        <section class="hero-content">
+            <p class="tagline">
+                <span>🌿</span>
+                Fresh • Healthy • Homemade
+            </p>
+
+            <h1>
+                Homemade Tiffins,<br>
+                Delivered<br>
+                Fresh Daily.
+                <span class="hero-heart">♡</span>
+            </h1>
+
+            <p class="hero-text">
+                Discover warm, affordable and freshly cooked meals from trusted home chefs near you.
+            </p>
+
+            <div class="hero-buttons">
+                <button class="primary-btn">
+                    Explore Meals
+                    <span>→</span>
+                </button>
+
+                <button class="secondary-btn">
+                    View Plans
+                </button>
+            </div>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <div class="stat-icon">♧</div>
+                    <div>
+                        <h3>50+</h3>
+                        <p>Home Chefs</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange-icon">☆</div>
+                    <div>
+                        <h3>4.8★</h3>
+                        <p>Customer Rating</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">◷</div>
+                    <div>
+                        <h3>30min</h3>
+                        <p>Fast Delivery</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="menu-area" id="meals">
+
+            <div class="chef-specials glass-card">
+                <button class="heart-btn">♥</button>
+
+                <h2>
+                    Chef’s Specials
+                    <span>✣</span>
+                </h2>
+
+                <p class="section-subtitle">Handpicked homemade favourites</p>
+
+                <div class="special-item">
+                    <img src="chicken-biryani.jpg" alt="Chicken Biryani">
+
+                    <div>
+                        <h3>Chicken Biryani</h3>
+                        <p>Fragrant rice, tender chicken, raita</p>
+                        <strong>₹189</strong>
+                    </div>
+
+                    <button class="order-outline">Order</button>
+                </div>
+
+                <div class="special-item">
+                    <img src="rajma-chawal.jpg" alt="Rajma Chawal Combo">
+
+                    <div>
+                        <h3>Rajma Chawal Combo</h3>
+                        <p>Rajma curry, steamed rice, salad</p>
+                        <strong>₹149</strong>
+                    </div>
+
+                    <button class="order-outline">Order</button>
+                </div>
+            </div>
+
+            <div class="popular-meals glass-card">
+                <div class="section-heading">
+                    <h2>Popular Meals</h2>
+                    <a href="menu.html">View All</a>
+                </div>
+
+                <div class="meal-row">
+                    <img src="veg-thali.jpg" alt="Veg Thali">
+
+                    <div>
+                        <h3>Veg Thali</h3>
+                        <p>Dal, rice, 2 rotis, mix sabji, papad, salad</p>
+                    </div>
+
+                    <strong>₹139</strong>
+                    <button>+</button>
+                </div>
+
+                <div class="meal-row">
+                    <img src="protein-meal.jpg" alt="Chicken Protein Meal">
+
+                    <div>
+                        <h3>Chicken Protein Meal</h3>
+                        <p>Grilled chicken, rice, boiled egg, salad</p>
+                    </div>
+
+                    <strong>₹199</strong>
+                    <button>+</button>
+                </div>
+
+                <div class="meal-row">
+                    <img src="chole-bhature.jpg" alt="Chole Bhature">
+
+                    <div>
+                        <h3>Chole Bhature</h3>
+                        <p>2 bhature, spicy chole, pickle, onion salad</p>
+                    </div>
+
+                    <strong>₹149</strong>
+                    <button>+</button>
+                </div>
+
+                <div class="meal-row">
+                    <img src="paneer-meal.jpg" alt="Paneer Curry Meal">
+
+                    <div>
+                        <h3>Paneer Curry Meal</h3>
+                        <p>Paneer curry, 4 rotis, salad</p>
+                    </div>
+
+                    <strong>₹169</strong>
+                    <button>+</button>
+                </div>
+            </div>
+
+            <div class="bottom-menu">
+                <div class="mini-card dessert-card">
+                    <div class="mini-heading">
+                        <h2>Special Desserts</h2>
+                        <span>🍮</span>
+                    </div>
+
+                    <div class="mini-row">
+                        <img src="gulabjamun.jpg" alt="Gulab Jamun">
+
+                        <div>
+                            <h3>Gulab Jamun</h3>
+                            <p>Soft & delicious, 2 pcs</p>
+                            <strong>₹79</strong>
+                        </div>
+
+                        <button>+</button>
+                    </div>
+                </div>
+
+                <div class="mini-card drink-card">
+                    <div class="mini-heading">
+                        <h2>Special Drinks</h2>
+                        <span>🧃</span>
+                    </div>
+
+                    <div class="mini-row">
+                        <img src="masalachaas.jpg" alt="Masala Chaas">
+
+                        <div>
+                            <h3>Masala Chaas</h3>
+                            <p>Refreshing spiced buttermilk</p>
+                            <strong>₹49</strong>
+                        </div>
+
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="how-it-works">
+        <div class="how-header">
+            <p class="how-badge">🌿 Simple Process</p>
+
+            <h2>How HomeFeast Works</h2>
+
+            <p class="how-subtext">
+                Ordering fresh homemade meals is simple. Choose your food,
+                pick a plan, and enjoy warm tiffins delivered to your doorstep.
+            </p>
+        </div>
+
+        <div class="how-cards">
+            <div class="how-card">
+                <div class="how-icon green-bg">🍱</div>
+                <div class="how-dots"></div>
+                <span class="how-number green-text">01</span>
+
+                <h3>Choose Your Meal</h3>
+
+                <p>
+                    Browse fresh homemade dishes and select your favorite meal for the day.
+                </p>
+            </div>
+
+            <div class="how-card">
+                <div class="how-icon peach-bg">📅</div>
+                <div class="how-dots"></div>
+                <span class="how-number orange-text">02</span>
+
+                <h3>Pick a Plan</h3>
+
+                <p>
+                    Choose daily, weekly, or monthly tiffin plans based on your routine.
+                </p>
+            </div>
+
+            <div class="how-card">
+                <div class="how-icon yellow-bg">🚚</div>
+                <div class="how-dots"></div>
+                <span class="how-number yellow-text">03</span>
+
+                <h3>Get Fresh Delivery</h3>
+
+                <p>
+                    Enjoy warm, freshly prepared homemade food delivered to your doorstep.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS SECTION -->
+    <section class="reviews-section" id="reviews">
+        <div class="reviews-header">
+            <p class="reviews-badge">Customer Stories</p>
+
+            <h2>What People Say About HomeFeast</h2>
+
+            <p>
+                Real experiences from people who choose fresh homemade meals for their daily routine.
+            </p>
+        </div>
+
+        <div class="reviews-container">
+            <div class="review-card">
+                <div class="review-top">
+                    <div class="review-avatar">E</div>
+
+                    <div>
+                        <h3>Eshika Das</h3>
+                        <p>College Student</p>
+                    </div>
+                </div>
+
+                <div class="stars">★★★★★</div>
+
+                <p class="review-text">
+                    HomeFeast makes daily meals so easy. The food feels homemade, fresh, and affordable, which is perfect for students living away from home.
+                </p>
+            </div>
+
+            <div class="review-card featured-review">
+                <div class="quote-mark">“</div>
+
+                <div class="review-top">
+                    <div class="review-avatar orange-avatar">A</div>
+
+                    <div>
+                        <h3>Ananya Sharma</h3>
+                        <p>Working Professional</p>
+                    </div>
+                </div>
+
+                <div class="stars">★★★★★</div>
+
+                <p class="review-text">
+                    The weekly plan is really convenient. I don't have to worry about lunch every day, and the meals taste warm, simple, and comforting.
+                </p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-top">
+                    <div class="review-avatar">R</div>
+
+                    <div>
+                        <h3>Rahul Verma</h3>
+                        <p>Regular Customer</p>
+                    </div>
+                </div>
+
+                <div class="stars">★★★★★</div>
+
+                <p class="review-text">
+                    I like that the meals are not too oily and feel balanced. Delivery is also quick, and the monthly plan is budget-friendly.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>HomeFeast</h2>
+                <p>
+                    Fresh, affordable and comforting homemade meals delivered with care.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="plans.html">Meal Plans</a>
+                <a href="menu.html">Full Menu</a>
+                <a href="order.html">Order Now</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="menu.html">Popular Meals</a>
+                <a href="menu.html">Chef’s Specials</a>
+                <a href="about.html">Why Choose Us</a>
+                <a href="#reviews">Reviews</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>📍 Bhubaneswar, Odisha</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉️ hello@homefeast.com</p>
+
+                <div class="socials">
+                    <span>f</span>
+                    <span>in</span>
+                    <span>ig</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 HomeFeast. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now | HomeFeast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-heart">♡</span>
+            <h2>HomeFeast</h2>
+            <p>Homemade with love</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Meals</a>
+            <a href="plans.html">Plans</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html" class="active">Contact</a>
+        </nav>
+
+        <button class="nav-btn" onclick="window.location.href='order.html'">
+            Order Now
+            <span>⌂</span>
+        </button>
+    </header>
+
+    <main class="order-page">
+
+        <section class="order-hero">
+            <div class="order-info">
+                <p class="order-badge">Start Your Tiffin Journey</p>
+
+                <h1>Ready to enjoy fresh homemade meals?</h1>
+
+                <p class="order-text">
+                    Fill in your details and we’ll help you choose the best tiffin plan
+                    according to your routine, taste, and location.
+                </p>
+
+                <div class="order-highlights">
+                    <div>
+                        <span>✓</span>
+                        <p>Quick response</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>Flexible meal plans</p>
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        <p>Fresh homemade food</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="order-form">
+                <h2>Place Your Request</h2>
+                <p class="form-subtitle">Tell us what you need and we’ll get back to you soon.</p>
+
+                <div class="input-group">
+                    <label for="selectedMeals">Selected Meals</label>
+                    <textarea id="selectedMeals" rows="3" placeholder="Your selected meals will appear here"></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="Enter your phone number" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="meal">Meal Preference</label>
+                        <select id="meal" required>
+                            <option value="">Select meal type</option>
+                            <option>Veg Meal</option>
+                            <option>Non-Veg Meal</option>
+                            <option>Both Veg & Non-Veg</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="plan">Plan Type</label>
+                        <select id="plan" required>
+                            <option value="">Select plan</option>
+                            <option>Daily Plan</option>
+                            <option>Weekly Plan</option>
+                            <option>Monthly Plan</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+    <div class="input-group">
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" min="1" value="1" required>
+    </div>
+
+    <div class="input-group">
+        <label for="mealTime">Meal Time</label>
+        <select id="mealTime" required>
+            <option value="">Select meal time</option>
+            <option>Lunch</option>
+            <option>Dinner</option>
+            <option>Both Lunch & Dinner</option>
+        </select>
+    </div>
+</div>
+
+<div class="input-group">
+    <label for="deliveryTime">Preferred Delivery Time</label>
+    <input type="time" id="deliveryTime" required>
+</div>
+
+                <div class="input-group">
+                    <label for="address">Delivery Address</label>
+                    <input type="text" id="address" placeholder="Enter your delivery location" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="message">Additional Message</label>
+                    <textarea id="message" rows="4" placeholder="Any food preference, timing, or special request?"></textarea>
+                </div>
+
+                <button type="submit" class="submit-order-btn">
+                    Submit Request
+                    <span>→</span>
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>HomeFeast</h2>
+                <p>
+                    Fresh, affordable and comforting homemade meals delivered with care.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="plans.html">Meal Plans</a>
+                <a href="menu.html">Full Menu</a>
+                <a href="order.html">Order Now</a>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="menu.html">Popular Meals</a>
+                <a href="menu.html">Chef’s Specials</a>
+                <a href="about.html">Why Choose Us</a>
+                <a href="index.html#reviews">Reviews</a>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p>📍 Bhubaneswar, Odisha</p>
+                <p>📞 +91 98765 43210</p>
+                <p>✉️ hello@homefeast.com</p>
+
+                <div class="socials">
+                    <span>f</span>
+                    <span>in</span>
+                    <span>ig</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 HomeFeast. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meal Plans | HomeFeast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-heart">♡</span>
+            <h2>HomeFeast</h2>
+            <p>Homemade with love</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Meals</a>
+            <a href="plans.html" class="active">Plans</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button class="cart-btn" onclick="window.location.href='order.html'">
+                🛒
+                <span id="cartCount">0</span>
+            </button>
+
+            <button class="nav-btn" onclick="window.location.href='order.html'">
+                Order Now
+                <span>⌂</span>
+            </button>
+        </div>
+    </header>
+
+    <section class="meal-plans plans-page">
+        <div class="plans-header">
+            <p class="plans-badge">Flexible Tiffin Plans</p>
+
+            <h2>Choose Your Meal Plan</h2>
+
+            <p>
+                Affordable homemade meal plans designed for students, working professionals,
+                and anyone who wants fresh food daily.
+            </p>
+        </div>
+
+        <div class="plans-container">
+
+            <div class="plan-card">
+                <div class="plan-label">Daily</div>
+
+                <h3>Daily Plan</h3>
+
+                <p class="plan-desc">
+                    Perfect if you want to order fresh homemade food for a single day.
+                </p>
+
+                <div class="plan-price">
+                    <h2>₹149</h2>
+                    <span>/ meal</span>
+                </div>
+
+                <ul>
+                    <li>Fresh lunch or dinner</li>
+                    <li>Choose from daily menu</li>
+                    <li>No long-term commitment</li>
+                    <li>Doorstep delivery</li>
+                </ul>
+
+                <button class="plan-btn">Choose Plan</button>
+            </div>
+
+            <div class="plan-card featured-plan">
+                <div class="popular-tag">Most Popular</div>
+
+                <div class="plan-label">Weekly</div>
+
+                <h3>Weekly Plan</h3>
+
+                <p class="plan-desc">
+                    Best for students and professionals who need regular homemade meals.
+                </p>
+
+                <div class="plan-price">
+                    <h2>₹899</h2>
+                    <span>/ week</span>
+                </div>
+
+                <ul>
+                    <li>6 fresh homemade meals</li>
+                    <li>Veg and non-veg options</li>
+                    <li>Priority delivery support</li>
+                    <li>Better value than daily orders</li>
+                </ul>
+
+                <button class="plan-btn">Choose Plan</button>
+            </div>
+
+            <div class="plan-card">
+                <div class="plan-label">Monthly</div>
+
+                <h3>Monthly Plan</h3>
+
+                <p class="plan-desc">
+                    Ideal for a complete tiffin routine with consistent homemade food.
+                </p>
+
+                <div class="plan-price">
+                    <h2>₹3299</h2>
+                    <span>/ month</span>
+                </div>
+
+                <ul>
+                    <li>24 fresh homemade meals</li>
+                    <li>Weekly menu rotation</li>
+                    <li>Pause or resume flexibility</li>
+                    <li>Best value for regular users</li>
+                </ul>
+
+                <button class="plan-btn">Choose Plan</button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="simple-footer">
+        <p>© 2026 HomeFeast. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
