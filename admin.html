@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | HomeFeast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="brand">
+            <span class="brand-heart">♡</span>
+            <h2>HomeFeast</h2>
+            <p>Admin Panel</p>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Meals</a>
+            <a href="plans.html">Plans</a>
+            <a href="about.html">About Us</a>
+            <a href="order.html">Contact</a>
+        </nav>
+
+        <button class="nav-btn" onclick="logoutAdmin()">
+            Logout
+            <span>→</span>
+        </button>
+    </header>
+
+    <main class="admin-page">
+
+        <section class="admin-hero">
+            <p class="admin-badge">Admin Dashboard</p>
+
+            <h1>Manage HomeFeast Orders</h1>
+
+            <p>
+                View customer orders, selected meals, delivery details, and update order status.
+                This is a frontend-only admin dashboard prototype.
+            </p>
+        </section>
+
+        <section class="admin-stats">
+            <div class="admin-stat-card">
+                <h3 id="totalOrders">0</h3>
+                <p>Total Orders</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3 id="placedOrders">0</h3>
+                <p>Order Placed</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3 id="acceptedOrders">0</h3>
+                <p>Accepted</p>
+            </div>
+
+            <div class="admin-stat-card">
+                <h3 id="deliveredOrders">0</h3>
+                <p>Delivered</p>
+            </div>
+        </section>
+
+        <section class="orders-section">
+            <div class="orders-heading">
+                <div>
+                    <h2>Recent Orders</h2>
+                    <p>Sample order records for frontend demonstration.</p>
+                </div>
+
+                <button onclick="resetDemoOrders()" class="refresh-btn">
+                    Reset Demo Orders
+                </button>
+            </div>
+
+            <div id="ordersContainer" class="orders-container"></div>
+        </section>
+
+    </main>
+
+    <footer class="simple-footer">
+        <p>© 2026 HomeFeast. Admin Dashboard.</p>
+    </footer>
+
+    <script>
+        if (localStorage.getItem("homefeastAdminLoggedIn") !== "true") {
+            window.location.href = "admin-login.html";
+        }
+
+        const ordersContainer = document.querySelector("#ordersContainer");
+
+        const defaultOrders = [
+            {
+                orderId: "HF2026001",
+                name: "Eshika Das",
+                phone: "7854855843",
+                selectedMeals: "Chicken Biryani, Masala Chaas",
+                meal: "Non-Veg Meal",
+                plan: "Daily Plan",
+                quantity: "1",
+                mealTime: "Lunch",
+                deliveryTime: "13:30",
+                address: "Bhubaneswar, Odisha",
+                message: "Please keep it mildly spicy.",
+                status: "Order Placed",
+                createdAt: "2026-05-30T10:30:00"
+            },
+            {
+                orderId: "HF2026002",
+                name: "Ananya Sharma",
+                phone: "9876543210",
+                selectedMeals: "Veg Thali, Gulab Jamun",
+                meal: "Veg Meal",
+                plan: "Weekly Plan",
+                quantity: "2",
+                mealTime: "Dinner",
+                deliveryTime: "20:00",
+                address: "Patia, Bhubaneswar",
+                message: "Add extra salad.",
+                status: "Accepted",
+                createdAt: "2026-05-30T12:15:00"
+            },
+            {
+                orderId: "HF2026003",
+                name: "Rahul Verma",
+                phone: "9123456780",
+                selectedMeals: "Paneer Curry Meal",
+                meal: "Veg Meal",
+                plan: "Monthly Plan",
+                quantity: "1",
+                mealTime: "Both Lunch & Dinner",
+                deliveryTime: "12:45",
+                address: "KIIT Square, Bhubaneswar",
+                message: "No onion please.",
+                status: "Preparing",
+                createdAt: "2026-05-30T14:00:00"
+            }
+        ];
+
+        function getOrders() {
+            const savedOrders = localStorage.getItem("homefeastDemoOrders");
+
+            if (savedOrders) {
+                return JSON.parse(savedOrders);
+            }
+
+            localStorage.setItem("homefeastDemoOrders", JSON.stringify(defaultOrders));
+            return defaultOrders;
+        }
+
+        function saveOrders(orders) {
+            localStorage.setItem("homefeastDemoOrders", JSON.stringify(orders));
+        }
+
+        function logoutAdmin() {
+            localStorage.removeItem("homefeastAdminLoggedIn");
+            window.location.href = "admin-login.html";
+        }
+
+        function loadOrders() {
+            const orders = getOrders();
+
+            if (orders.length === 0) {
+                ordersContainer.innerHTML = `
+                    <p class="empty-orders">No orders found yet.</p>
+                `;
+
+                updateStats([]);
+                return;
+            }
+
+            updateStats(orders);
+
+            ordersContainer.innerHTML = orders.map((order) => {
+                return `
+                    <div class="admin-order-card">
+                        <div class="admin-order-top">
+                            <div>
+                                <p class="admin-order-id">Order ID</p>
+                                <h3>${order.orderId}</h3>
+                            </div>
+
+                            <span class="status-pill ${getStatusClass(order.status)}">
+                                ${order.status}
+                            </span>
+                        </div>
+
+                        <div class="admin-order-grid">
+                            <div>
+                                <p>Customer</p>
+                                <h4>${order.name}</h4>
+                            </div>
+
+                            <div>
+                                <p>Phone</p>
+                                <h4>${order.phone}</h4>
+                            </div>
+
+                            <div>
+                                <p>Meal Preference</p>
+                                <h4>${order.meal}</h4>
+                            </div>
+
+                            <div>
+                                <p>Plan</p>
+                                <h4>${order.plan}</h4>
+                            </div>
+
+                            <div>
+                                <p>Quantity</p>
+                                <h4>${order.quantity}</h4>
+                            </div>
+
+                            <div>
+                                <p>Meal Time</p>
+                                <h4>${order.mealTime}</h4>
+                            </div>
+
+                            <div>
+                                <p>Delivery Time</p>
+                                <h4>${order.deliveryTime}</h4>
+                            </div>
+
+                            <div>
+                                <p>Submitted On</p>
+                                <h4>${formatDate(order.createdAt)}</h4>
+                            </div>
+                        </div>
+
+                        <div class="admin-selected-meals">
+                            <p>Selected Meals</p>
+                            <h4>${order.selectedMeals}</h4>
+                        </div>
+
+                        <div class="admin-address">
+                            <p>Delivery Address</p>
+                            <h4>${order.address}</h4>
+                        </div>
+
+                        <div class="admin-message">
+                            <p>Message</p>
+                            <h4>${order.message}</h4>
+                        </div>
+
+                        <div class="admin-actions">
+                            <button onclick="updateOrderStatus('${order.orderId}', 'Accepted')">
+                                Accept
+                            </button>
+
+                            <button onclick="updateOrderStatus('${order.orderId}', 'Preparing')">
+                                Preparing
+                            </button>
+
+                            <button onclick="updateOrderStatus('${order.orderId}', 'Delivered')">
+                                Delivered
+                            </button>
+
+                            <button class="delete-order-btn" onclick="deleteOrder('${order.orderId}')">
+                                Delete
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join("");
+        }
+
+        function updateOrderStatus(orderId, status) {
+            const orders = getOrders();
+
+            const updatedOrders = orders.map((order) => {
+                if (order.orderId === orderId) {
+                    return {
+                        ...order,
+                        status: status
+                    };
+                }
+
+                return order;
+            });
+
+            saveOrders(updatedOrders);
+            loadOrders();
+            alert(`Order status updated to ${status}`);
+        }
+
+        function deleteOrder(orderId) {
+            const confirmDelete = confirm("Are you sure you want to delete this order?");
+
+            if (!confirmDelete) {
+                return;
+            }
+
+            const orders = getOrders();
+            const updatedOrders = orders.filter((order) => order.orderId !== orderId);
+
+            saveOrders(updatedOrders);
+            loadOrders();
+        }
+
+        function resetDemoOrders() {
+            localStorage.setItem("homefeastDemoOrders", JSON.stringify(defaultOrders));
+            loadOrders();
+        }
+
+        function updateStats(orders) {
+            document.querySelector("#totalOrders").innerText = orders.length;
+
+            document.querySelector("#placedOrders").innerText =
+                orders.filter((order) => order.status === "Order Placed").length;
+
+            document.querySelector("#acceptedOrders").innerText =
+                orders.filter((order) => order.status === "Accepted").length;
+
+            document.querySelector("#deliveredOrders").innerText =
+                orders.filter((order) => order.status === "Delivered").length;
+        }
+
+        function getStatusClass(status) {
+            if (status === "Accepted") {
+                return "accepted";
+            }
+
+            if (status === "Preparing") {
+                return "preparing";
+            }
+
+            if (status === "Delivered") {
+                return "delivered";
+            }
+
+            return "placed";
+        }
+
+        function formatDate(dateString) {
+            const date = new Date(dateString);
+
+            return date.toLocaleString("en-IN", {
+                dateStyle: "medium",
+                timeStyle: "short"
+            });
+        }
+
+        loadOrders();
+    </script>
+</body>
+</html>

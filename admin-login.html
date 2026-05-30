@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | HomeFeast</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="admin-login-page">
+
+        <section class="admin-login-card">
+            <div class="admin-login-brand">
+                <span>♡</span>
+                <h1>HomeFeast</h1>
+                <p>Admin Access Panel</p>
+            </div>
+
+            <form class="admin-login-form" id="adminLoginForm">
+                <h2>Admin Login</h2>
+                <p>Enter your admin credentials to manage orders.</p>
+
+                <div class="input-group">
+                    <label for="adminUsername">Username</label>
+                    <input type="text" id="adminUsername" placeholder="Enter username" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="adminPassword">Password</label>
+                    <input type="password" id="adminPassword" placeholder="Enter password" required>
+                </div>
+
+                <p class="login-error" id="loginError">
+                    Invalid username or password.
+                </p>
+
+                <button type="submit" class="submit-order-btn">
+                    Login to Dashboard
+                    <span>→</span>
+                </button>
+
+                <button type="button" class="back-home-btn" onclick="window.location.href='index.html'">
+                    Back to Website
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <script>
+        const adminLoginForm = document.querySelector("#adminLoginForm");
+        const loginError = document.querySelector("#loginError");
+
+        adminLoginForm.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const username = document.querySelector("#adminUsername").value.trim();
+            const password = document.querySelector("#adminPassword").value.trim();
+
+            if (username === "admin" && password === "homefeast123") {
+                localStorage.setItem("homefeastAdminLoggedIn", "true");
+                window.location.href = "admin.html";
+            } else {
+                loginError.classList.add("show");
+            }
+        });
+
+        document.querySelector("#adminUsername").addEventListener("input", () => {
+            loginError.classList.remove("show");
+        });
+
+        document.querySelector("#adminPassword").addEventListener("input", () => {
+            loginError.classList.remove("show");
+        });
+    </script>
+</body>
+</html>
